@@ -1391,5 +1391,19 @@
     "trigger_time": "11/29 01:00",
     "notified_at": "2026/11/28 17:21:23",
     "extra": {}
+  },
+  "TRX_short_exit_1795888800000": {
+    "symbol": "TRX",
+    "sig_type": "short_exit",
+    "trigger_time": "11/29 02:00",
+    "notified_at": "2026/11/28 18:11:09",
+    "extra": {}
+  },
+  "AVAX_short_exit_1795888800000": {
+    "symbol": "AVAX",
+    "sig_type": "short_exit",
+    "trigger_time": "11/29 02:00",
+    "notified_at": "2026/11/28 18:11:09",
+    "extra": {}
   }
 }
