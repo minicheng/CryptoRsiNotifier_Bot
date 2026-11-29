@@ -1384,5 +1384,33 @@
     "trigger_time": "11/29 17:00",
     "notified_at": "2026/11/29 09:41:17",
     "extra": {}
+  },
+  "BTC_short_exit_1795942800000": {
+    "symbol": "BTC",
+    "sig_type": "short_exit",
+    "trigger_time": "11/29 17:00",
+    "notified_at": "2026/11/29 09:51:47",
+    "extra": {}
+  },
+  "BNB_short_exit_1795942800000": {
+    "symbol": "BNB",
+    "sig_type": "short_exit",
+    "trigger_time": "11/29 17:00",
+    "notified_at": "2026/11/29 09:51:47",
+    "extra": {}
+  },
+  "NEAR_short_exit_1795942800000": {
+    "symbol": "NEAR",
+    "sig_type": "short_exit",
+    "trigger_time": "11/29 17:00",
+    "notified_at": "2026/11/29 09:51:47",
+    "extra": {}
+  },
+  "GRAM_short_exit_1795942800000": {
+    "symbol": "GRAM",
+    "sig_type": "short_exit",
+    "trigger_time": "11/29 17:00",
+    "notified_at": "2026/11/29 09:51:47",
+    "extra": {}
   }
 }
