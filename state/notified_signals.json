@@ -1440,5 +1440,26 @@
     "trigger_time": "11/29 18:00",
     "notified_at": "2026/11/29 10:11:21",
     "extra": {}
+  },
+  "ZEC_short_exit_1795946400000": {
+    "symbol": "ZEC",
+    "sig_type": "short_exit",
+    "trigger_time": "11/29 18:00",
+    "notified_at": "2026/11/29 10:21:26",
+    "extra": {}
+  },
+  "DOGE_short_exit_1795946400000": {
+    "symbol": "DOGE",
+    "sig_type": "short_exit",
+    "trigger_time": "11/29 18:00",
+    "notified_at": "2026/11/29 10:21:26",
+    "extra": {}
+  },
+  "LTC_short_exit_1795946400000": {
+    "symbol": "LTC",
+    "sig_type": "short_exit",
+    "trigger_time": "11/29 18:00",
+    "notified_at": "2026/11/29 10:21:26",
+    "extra": {}
   }
 }
