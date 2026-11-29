@@ -1,11 +1,4 @@
 {
-  "LINK_short_exit_1794700800000": {
-    "symbol": "LINK",
-    "sig_type": "short_exit",
-    "trigger_time": "11/15 08:00",
-    "notified_at": "2026/11/15 00:31:34",
-    "extra": {}
-  },
   "XRP_short_exit_1794704400000": {
     "symbol": "XRP",
     "sig_type": "short_exit",
@@ -1362,6 +1355,13 @@
     "sig_type": "short_exit",
     "trigger_time": "11/29 05:00",
     "notified_at": "2026/11/28 21:31:23",
+    "extra": {}
+  },
+  "LINK_short_exit_1795910400000": {
+    "symbol": "LINK",
+    "sig_type": "short_exit",
+    "trigger_time": "11/29 08:00",
+    "notified_at": "2026/11/29 00:41:05",
     "extra": {}
   }
 }
