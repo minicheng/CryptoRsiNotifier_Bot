@@ -1489,5 +1489,19 @@
     "trigger_time": "11/29 20:00",
     "notified_at": "2026/11/29 13:01:54",
     "extra": {}
+  },
+  "XRP_short_entry_1795957200000": {
+    "symbol": "XRP",
+    "sig_type": "short_entry",
+    "trigger_time": "11/29 21:00",
+    "notified_at": "2026/11/29 13:31:30",
+    "extra": {}
+  },
+  "ADA_short_entry_1795957200000": {
+    "symbol": "ADA",
+    "sig_type": "short_entry",
+    "trigger_time": "11/29 21:00",
+    "notified_at": "2026/11/29 13:31:30",
+    "extra": {}
   }
 }
