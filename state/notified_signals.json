@@ -1524,5 +1524,12 @@
     "trigger_time": "12/01 04:00",
     "notified_at": "2026/11/30 20:11:21",
     "extra": {}
+  },
+  "TRX_short_exit_1796072400000": {
+    "symbol": "TRX",
+    "sig_type": "short_exit",
+    "trigger_time": "12/01 05:00",
+    "notified_at": "2026/11/30 21:31:25",
+    "extra": {}
   }
 }
