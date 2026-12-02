@@ -1524,5 +1524,12 @@
     "trigger_time": "12/02 20:00",
     "notified_at": "2026/12/02 12:01:38",
     "extra": {}
+  },
+  "GRAM_short_exit_1796238000000": {
+    "symbol": "GRAM",
+    "sig_type": "short_exit",
+    "trigger_time": "12/03 03:00",
+    "notified_at": "2026/12/02 19:41:43",
+    "extra": {}
   }
 }
