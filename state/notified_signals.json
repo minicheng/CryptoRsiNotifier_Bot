@@ -1573,5 +1573,12 @@
     "trigger_time": "12/02 16:00",
     "notified_at": "2026/12/02 08:01:45",
     "extra": {}
+  },
+  "CC_short_entry_1796212800000": {
+    "symbol": "CC",
+    "sig_type": "short_entry",
+    "trigger_time": "12/02 20:00",
+    "notified_at": "2026/12/02 12:01:38",
+    "extra": {}
   }
 }
