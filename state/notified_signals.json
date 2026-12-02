@@ -1,11 +1,4 @@
 {
-  "BTC_short_exit_1795032000000": {
-    "symbol": "BTC",
-    "sig_type": "short_exit",
-    "trigger_time": "11/19 04:00",
-    "notified_at": "2026/11/18 20:41:43",
-    "extra": {}
-  },
   "BNB_short_exit_1795039200000": {
     "symbol": "BNB",
     "sig_type": "short_exit",
