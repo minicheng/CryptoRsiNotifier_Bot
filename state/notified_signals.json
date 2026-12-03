@@ -1678,5 +1678,19 @@
     "trigger_time": "12/03 15:00",
     "notified_at": "2026/12/03 07:11:50",
     "extra": {}
+  },
+  "HYPE_short_exit_1796281200000": {
+    "symbol": "HYPE",
+    "sig_type": "short_exit",
+    "trigger_time": "12/03 15:00",
+    "notified_at": "2026/12/03 07:21:17",
+    "extra": {}
+  },
+  "ADA_short_exit_1796281200000": {
+    "symbol": "ADA",
+    "sig_type": "short_exit",
+    "trigger_time": "12/03 15:00",
+    "notified_at": "2026/12/03 07:21:17",
+    "extra": {}
   }
 }
