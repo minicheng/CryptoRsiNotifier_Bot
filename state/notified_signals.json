@@ -1,11 +1,4 @@
 {
-  "UNI_short_exit_1795100400000": {
-    "symbol": "UNI",
-    "sig_type": "short_exit",
-    "trigger_time": "11/19 23:00",
-    "notified_at": "2026/11/19 15:21:23",
-    "extra": {}
-  },
   "XLM_short_exit_1795104000000": {
     "symbol": "XLM",
     "sig_type": "short_exit",
