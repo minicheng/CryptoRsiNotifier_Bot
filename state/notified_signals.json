@@ -1,11 +1,4 @@
 {
-  "NEAR_short_exit_1795125600000": {
-    "symbol": "NEAR",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 06:00",
-    "notified_at": "2026/11/19 22:11:24",
-    "extra": {}
-  },
   "TRX_short_entry_1795125600000": {
     "symbol": "TRX",
     "sig_type": "short_entry",
