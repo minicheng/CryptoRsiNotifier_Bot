@@ -1,11 +1,4 @@
 {
-  "XMR_short_exit_1795107600000": {
-    "symbol": "XMR",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 01:00",
-    "notified_at": "2026/11/19 17:11:22",
-    "extra": {}
-  },
   "TRX_short_entry_1795111200000": {
     "symbol": "TRX",
     "sig_type": "short_entry",
