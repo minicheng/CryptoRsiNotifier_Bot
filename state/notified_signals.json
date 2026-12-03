@@ -1,11 +1,4 @@
 {
-  "XLM_short_exit_1795122000000": {
-    "symbol": "XLM",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 05:00",
-    "notified_at": "2026/11/19 21:11:27",
-    "extra": {}
-  },
   "BTC_short_exit_1795122000000": {
     "symbol": "BTC",
     "sig_type": "short_exit",
@@ -1705,6 +1698,13 @@
     "sig_type": "short_exit",
     "trigger_time": "12/04 03:00",
     "notified_at": "2026/12/03 19:21:46",
+    "extra": {}
+  },
+  "TRX_short_exit_1796331600000": {
+    "symbol": "TRX",
+    "sig_type": "short_exit",
+    "trigger_time": "12/04 05:00",
+    "notified_at": "2026/12/03 21:11:33",
     "extra": {}
   }
 }
