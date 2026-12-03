@@ -1545,5 +1545,12 @@
     "trigger_time": "12/03 10:00",
     "notified_at": "2026/12/03 02:31:25",
     "extra": {}
+  },
+  "LTC_short_exit_1796270400000": {
+    "symbol": "LTC",
+    "sig_type": "short_exit",
+    "trigger_time": "12/03 12:00",
+    "notified_at": "2026/12/03 04:21:37",
+    "extra": {}
   }
 }
