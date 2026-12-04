@@ -1461,5 +1461,26 @@
     "trigger_time": "12/05 02:00",
     "notified_at": "2026/12/04 19:01:59",
     "extra": {}
+  },
+  "LINK_short_exit_1796414400000": {
+    "symbol": "LINK",
+    "sig_type": "short_exit",
+    "trigger_time": "12/05 04:00",
+    "notified_at": "2026/12/04 20:32:05",
+    "extra": {}
+  },
+  "BCH_short_exit_1796414400000": {
+    "symbol": "BCH",
+    "sig_type": "short_exit",
+    "trigger_time": "12/05 04:00",
+    "notified_at": "2026/12/04 20:32:05",
+    "extra": {}
+  },
+  "XLM_short_exit_1796414400000": {
+    "symbol": "XLM",
+    "sig_type": "short_exit",
+    "trigger_time": "12/05 04:00",
+    "notified_at": "2026/12/04 20:32:05",
+    "extra": {}
   }
 }
