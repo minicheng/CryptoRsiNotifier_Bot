@@ -1,25 +1,4 @@
 {
-  "XMR_short_exit_1795183200000": {
-    "symbol": "XMR",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 22:00",
-    "notified_at": "2026/11/20 14:41:42",
-    "extra": {}
-  },
-  "UNI_short_exit_1795183200000": {
-    "symbol": "UNI",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 22:00",
-    "notified_at": "2026/11/20 14:41:42",
-    "extra": {}
-  },
-  "SUI_short_exit_1795183200000": {
-    "symbol": "SUI",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 22:00",
-    "notified_at": "2026/11/20 14:41:42",
-    "extra": {}
-  },
   "HYPE_short_exit_1795186800000": {
     "symbol": "HYPE",
     "sig_type": "short_exit",
@@ -1593,6 +1572,13 @@
     "sig_type": "short_exit",
     "trigger_time": "12/04 17:00",
     "notified_at": "2026/12/04 09:51:42",
+    "extra": {}
+  },
+  "XMR_short_exit_1796392800000": {
+    "symbol": "XMR",
+    "sig_type": "short_exit",
+    "trigger_time": "12/04 22:00",
+    "notified_at": "2026/12/04 14:51:45",
     "extra": {}
   }
 }
