@@ -1,25 +1,4 @@
 {
-  "BCH_short_exit_1795176000000": {
-    "symbol": "BCH",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 20:00",
-    "notified_at": "2026/11/20 13:32:10",
-    "extra": {}
-  },
-  "UNI_short_exit_1795179600000": {
-    "symbol": "UNI",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 21:00",
-    "notified_at": "2026/11/20 13:32:10",
-    "extra": {}
-  },
-  "SUI_short_exit_1795179600000": {
-    "symbol": "SUI",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 21:00",
-    "notified_at": "2026/11/20 13:32:10",
-    "extra": {}
-  },
   "HYPE_short_exit_1795183200000": {
     "symbol": "HYPE",
     "sig_type": "short_exit",
