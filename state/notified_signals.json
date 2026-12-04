@@ -1538,5 +1538,26 @@
     "trigger_time": "12/05 06:00",
     "notified_at": "2026/12/04 22:41:32",
     "extra": {}
+  },
+  "XLM_short_exit_1796421600000": {
+    "symbol": "XLM",
+    "sig_type": "short_exit",
+    "trigger_time": "12/05 06:00",
+    "notified_at": "2026/12/04 22:51:37",
+    "extra": {}
+  },
+  "CC_short_exit_1796421600000": {
+    "symbol": "CC",
+    "sig_type": "short_exit",
+    "trigger_time": "12/05 06:00",
+    "notified_at": "2026/12/04 22:51:37",
+    "extra": {}
+  },
+  "SUI_short_exit_1796421600000": {
+    "symbol": "SUI",
+    "sig_type": "short_exit",
+    "trigger_time": "12/05 06:00",
+    "notified_at": "2026/12/04 22:51:37",
+    "extra": {}
   }
 }
