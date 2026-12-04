@@ -1615,5 +1615,12 @@
     "trigger_time": "12/04 13:00",
     "notified_at": "2026/12/04 05:41:18",
     "extra": {}
+  },
+  "BTC_short_exit_1796367600000": {
+    "symbol": "BTC",
+    "sig_type": "short_exit",
+    "trigger_time": "12/04 15:00",
+    "notified_at": "2026/12/04 07:51:49",
+    "extra": {}
   }
 }
