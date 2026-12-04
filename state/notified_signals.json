@@ -1,67 +1,4 @@
 {
-  "ETH_short_exit_1795186800000": {
-    "symbol": "ETH",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 23:00",
-    "notified_at": "2026/11/20 15:22:26",
-    "extra": {}
-  },
-  "BNB_short_exit_1795186800000": {
-    "symbol": "BNB",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 23:00",
-    "notified_at": "2026/11/20 15:22:26",
-    "extra": {}
-  },
-  "XRP_short_exit_1795186800000": {
-    "symbol": "XRP",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 23:00",
-    "notified_at": "2026/11/20 15:22:26",
-    "extra": {}
-  },
-  "SOL_short_exit_1795186800000": {
-    "symbol": "SOL",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 23:00",
-    "notified_at": "2026/11/20 15:22:26",
-    "extra": {}
-  },
-  "LINK_short_exit_1795186800000": {
-    "symbol": "LINK",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 23:00",
-    "notified_at": "2026/11/20 15:22:26",
-    "extra": {}
-  },
-  "XLM_short_exit_1795186800000": {
-    "symbol": "XLM",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 23:00",
-    "notified_at": "2026/11/20 15:22:26",
-    "extra": {}
-  },
-  "LTC_short_exit_1795186800000": {
-    "symbol": "LTC",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 23:00",
-    "notified_at": "2026/11/20 15:22:26",
-    "extra": {}
-  },
-  "CC_short_exit_1795186800000": {
-    "symbol": "CC",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 23:00",
-    "notified_at": "2026/11/20 15:22:26",
-    "extra": {}
-  },
-  "AVAX_short_exit_1795186800000": {
-    "symbol": "AVAX",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 23:00",
-    "notified_at": "2026/11/20 15:22:26",
-    "extra": {}
-  },
   "BTC_short_exit_1795186800000": {
     "symbol": "BTC",
     "sig_type": "short_exit",
@@ -1537,6 +1474,13 @@
     "sig_type": "short_exit",
     "trigger_time": "12/04 22:00",
     "notified_at": "2026/12/04 14:51:45",
+    "extra": {}
+  },
+  "XRP_short_exit_1796396400000": {
+    "symbol": "XRP",
+    "sig_type": "short_exit",
+    "trigger_time": "12/04 23:00",
+    "notified_at": "2026/12/04 15:31:41",
     "extra": {}
   }
 }
