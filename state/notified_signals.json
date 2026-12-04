@@ -1629,5 +1629,12 @@
     "trigger_time": "12/04 16:00",
     "notified_at": "2026/12/04 08:01:43",
     "extra": {}
+  },
+  "UNI_short_exit_1796371200000": {
+    "symbol": "UNI",
+    "sig_type": "short_exit",
+    "trigger_time": "12/04 16:00",
+    "notified_at": "2026/12/04 08:31:39",
+    "extra": {}
   }
 }
