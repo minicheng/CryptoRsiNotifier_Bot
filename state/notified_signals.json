@@ -1,32 +1,4 @@
 {
-  "ZEC_short_exit_1795136400000": {
-    "symbol": "ZEC",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 09:00",
-    "notified_at": "2026/11/20 02:01:41",
-    "extra": {}
-  },
-  "NEAR_short_exit_1795136400000": {
-    "symbol": "NEAR",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 09:00",
-    "notified_at": "2026/11/20 02:01:41",
-    "extra": {}
-  },
-  "LTC_short_exit_1795136400000": {
-    "symbol": "LTC",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 09:00",
-    "notified_at": "2026/11/20 02:01:41",
-    "extra": {}
-  },
-  "UNI_short_exit_1795136400000": {
-    "symbol": "UNI",
-    "sig_type": "short_exit",
-    "trigger_time": "11/20 09:00",
-    "notified_at": "2026/11/20 02:01:41",
-    "extra": {}
-  },
   "CC_short_exit_1795140000000": {
     "symbol": "CC",
     "sig_type": "short_exit",
@@ -1684,6 +1656,13 @@
     "sig_type": "short_entry",
     "trigger_time": "12/03 21:00",
     "notified_at": "2026/12/03 23:01:53",
+    "extra": {}
+  },
+  "ZEC_short_entry_1796320800000": {
+    "symbol": "ZEC",
+    "sig_type": "short_entry",
+    "trigger_time": "12/04 02:00",
+    "notified_at": "2026/12/04 02:01:52",
     "extra": {}
   }
 }
