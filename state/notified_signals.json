@@ -1496,5 +1496,26 @@
     "trigger_time": "12/05 17:00",
     "notified_at": "2026/12/05 09:21:24",
     "extra": {}
+  },
+  "BTC_short_exit_1796461200000": {
+    "symbol": "BTC",
+    "sig_type": "short_exit",
+    "trigger_time": "12/05 17:00",
+    "notified_at": "2026/12/05 10:31:44",
+    "extra": {}
+  },
+  "BNB_short_exit_1796464800000": {
+    "symbol": "BNB",
+    "sig_type": "short_exit",
+    "trigger_time": "12/05 18:00",
+    "notified_at": "2026/12/05 10:31:44",
+    "extra": {}
+  },
+  "SOL_short_exit_1796464800000": {
+    "symbol": "SOL",
+    "sig_type": "short_exit",
+    "trigger_time": "12/05 18:00",
+    "notified_at": "2026/12/05 10:31:44",
+    "extra": {}
   }
 }
