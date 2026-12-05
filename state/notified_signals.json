@@ -1545,5 +1545,12 @@
     "trigger_time": "12/05 08:00",
     "notified_at": "2026/12/05 00:51:37",
     "extra": {}
+  },
+  "HYPE_short_exit_1796436000000": {
+    "symbol": "HYPE",
+    "sig_type": "short_exit",
+    "trigger_time": "12/05 10:00",
+    "notified_at": "2026/12/05 02:31:19",
+    "extra": {}
   }
 }
