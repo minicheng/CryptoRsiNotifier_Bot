@@ -1,18 +1,4 @@
 {
-  "LINK_short_exit_1795230000000": {
-    "symbol": "LINK",
-    "sig_type": "short_exit",
-    "trigger_time": "11/21 11:00",
-    "notified_at": "2026/11/21 03:51:13",
-    "extra": {}
-  },
-  "BCH_short_exit_1795230000000": {
-    "symbol": "BCH",
-    "sig_type": "short_exit",
-    "trigger_time": "11/21 11:00",
-    "notified_at": "2026/11/21 03:51:13",
-    "extra": {}
-  },
   "BTC_short_entry_1795456800000": {
     "symbol": "BTC",
     "sig_type": "short_entry",
@@ -1474,6 +1460,13 @@
     "sig_type": "long_exit",
     "trigger_time": "12/05 11:00",
     "notified_at": "2026/12/05 03:51:12",
+    "extra": {}
+  },
+  "SUI_short_exit_1796443200000": {
+    "symbol": "SUI",
+    "sig_type": "short_exit",
+    "trigger_time": "12/05 12:00",
+    "notified_at": "2026/12/05 04:01:30",
     "extra": {}
   }
 }
