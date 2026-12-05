@@ -1,11 +1,4 @@
 {
-  "GRAM_short_exit_1795222800000": {
-    "symbol": "GRAM",
-    "sig_type": "short_exit",
-    "trigger_time": "11/21 09:00",
-    "notified_at": "2026/11/21 01:31:09",
-    "extra": {}
-  },
   "GRAM_short_exit_1795226400000": {
     "symbol": "GRAM",
     "sig_type": "short_exit",
