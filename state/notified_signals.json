@@ -1,11 +1,4 @@
 {
-  "SOL_short_exit_1795230000000": {
-    "symbol": "SOL",
-    "sig_type": "short_exit",
-    "trigger_time": "11/21 11:00",
-    "notified_at": "2026/11/21 03:41:50",
-    "extra": {}
-  },
   "LINK_short_exit_1795230000000": {
     "symbol": "LINK",
     "sig_type": "short_exit",
@@ -1474,6 +1467,13 @@
     "sig_type": "short_exit",
     "trigger_time": "12/05 10:00",
     "notified_at": "2026/12/05 02:31:19",
+    "extra": {}
+  },
+  "BTW_long_exit_1796439600000": {
+    "symbol": "BTW",
+    "sig_type": "long_exit",
+    "trigger_time": "12/05 11:00",
+    "notified_at": "2026/12/05 03:51:12",
     "extra": {}
   }
 }
