@@ -1622,5 +1622,12 @@
     "trigger_time": "12/05 22:00",
     "notified_at": "2026/12/05 15:01:43",
     "extra": {}
+  },
+  "SOL_short_exit_1796482800000": {
+    "symbol": "SOL",
+    "sig_type": "short_exit",
+    "trigger_time": "12/05 23:00",
+    "notified_at": "2026/12/05 15:51:27",
+    "extra": {}
   }
 }
