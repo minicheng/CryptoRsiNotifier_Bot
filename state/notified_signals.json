@@ -1601,5 +1601,19 @@
     "trigger_time": "12/05 20:00",
     "notified_at": "2026/12/05 12:51:32",
     "extra": {}
+  },
+  "ZEC_short_exit_1796472000000": {
+    "symbol": "ZEC",
+    "sig_type": "short_exit",
+    "trigger_time": "12/05 20:00",
+    "notified_at": "2026/12/05 13:11:31",
+    "extra": {}
+  },
+  "XLM_short_exit_1796475600000": {
+    "symbol": "XLM",
+    "sig_type": "short_exit",
+    "trigger_time": "12/05 21:00",
+    "notified_at": "2026/12/05 13:11:31",
+    "extra": {}
   }
 }
