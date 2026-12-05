@@ -1650,5 +1650,12 @@
     "trigger_time": "12/06 03:00",
     "notified_at": "2026/12/05 19:51:17",
     "extra": {}
+  },
+  "XMR_short_exit_1796508000000": {
+    "symbol": "XMR",
+    "sig_type": "short_exit",
+    "trigger_time": "12/06 06:00",
+    "notified_at": "2026/12/05 22:31:21",
+    "extra": {}
   }
 }
