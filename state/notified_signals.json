@@ -1559,5 +1559,12 @@
     "trigger_time": "12/05 08:00",
     "notified_at": "2026/12/05 00:11:19",
     "extra": {}
+  },
+  "BTW_long_exit_1796428800000": {
+    "symbol": "BTW",
+    "sig_type": "long_exit",
+    "trigger_time": "12/05 08:00",
+    "notified_at": "2026/12/05 00:51:37",
+    "extra": {}
   }
 }
