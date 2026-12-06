@@ -1657,5 +1657,19 @@
     "trigger_time": "12/06 06:00",
     "notified_at": "2026/12/05 22:31:21",
     "extra": {}
+  },
+  "XLM_short_entry_1796558400000": {
+    "symbol": "XLM",
+    "sig_type": "short_entry",
+    "trigger_time": "12/06 20:00",
+    "notified_at": "2026/12/06 12:01:36",
+    "extra": {}
+  },
+  "HBAR_short_entry_1796558400000": {
+    "symbol": "HBAR",
+    "sig_type": "short_entry",
+    "trigger_time": "12/06 20:00",
+    "notified_at": "2026/12/06 12:01:36",
+    "extra": {}
   }
 }
