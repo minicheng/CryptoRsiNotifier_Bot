@@ -1545,5 +1545,19 @@
     "trigger_time": "12/08 02:00",
     "notified_at": "2026/12/07 19:01:48",
     "extra": {}
+  },
+  "TRX_short_entry_1796709600000": {
+    "symbol": "TRX",
+    "sig_type": "short_entry",
+    "trigger_time": "12/08 14:00",
+    "notified_at": "2026/12/08 06:01:40",
+    "extra": {}
+  },
+  "BCH_short_entry_1796709600000": {
+    "symbol": "BCH",
+    "sig_type": "short_entry",
+    "trigger_time": "12/08 14:00",
+    "notified_at": "2026/12/08 06:01:40",
+    "extra": {}
   }
 }
