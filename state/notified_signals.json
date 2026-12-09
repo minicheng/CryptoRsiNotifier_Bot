@@ -1,18 +1,4 @@
 {
-  "HYPE_short_exit_1795590000000": {
-    "symbol": "HYPE",
-    "sig_type": "short_exit",
-    "trigger_time": "11/25 15:00",
-    "notified_at": "2026/11/25 07:41:22",
-    "extra": {}
-  },
-  "UNI_short_exit_1795590000000": {
-    "symbol": "UNI",
-    "sig_type": "short_exit",
-    "trigger_time": "11/25 15:00",
-    "notified_at": "2026/11/25 07:41:22",
-    "extra": {}
-  },
   "CC_short_entry_1795593600000": {
     "symbol": "CC",
     "sig_type": "short_entry",
