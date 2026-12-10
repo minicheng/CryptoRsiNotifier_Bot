@@ -1384,5 +1384,12 @@
     "trigger_time": "12/10 20:00",
     "notified_at": "2026/12/10 12:01:47",
     "extra": {}
+  },
+  "BNB_short_entry_1796911200000": {
+    "symbol": "BNB",
+    "sig_type": "short_entry",
+    "trigger_time": "12/10 22:00",
+    "notified_at": "2026/12/10 14:31:54",
+    "extra": {}
   }
 }
