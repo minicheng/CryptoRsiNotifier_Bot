@@ -1,11 +1,4 @@
 {
-  "ZEC_short_exit_1795701600000": {
-    "symbol": "ZEC",
-    "sig_type": "short_exit",
-    "trigger_time": "11/26 22:00",
-    "notified_at": "2026/11/26 15:01:38",
-    "extra": {}
-  },
   "GRAM_short_entry_1795708800000": {
     "symbol": "GRAM",
     "sig_type": "short_entry",
