@@ -1,11 +1,4 @@
 {
-  "GRAM_short_entry_1795708800000": {
-    "symbol": "GRAM",
-    "sig_type": "short_entry",
-    "trigger_time": "11/27 00:00",
-    "notified_at": "2026/11/26 16:11:21",
-    "extra": {}
-  },
   "XRP_short_entry_1795716000000": {
     "symbol": "XRP",
     "sig_type": "short_entry",
