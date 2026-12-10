@@ -1321,5 +1321,47 @@
     "trigger_time": "12/09 20:00",
     "notified_at": "2026/12/09 12:01:53",
     "extra": {}
+  },
+  "BNB_short_entry_1796860800000": {
+    "symbol": "BNB",
+    "sig_type": "short_entry",
+    "trigger_time": "12/10 08:00",
+    "notified_at": "2026/12/10 00:02:18",
+    "extra": {}
+  },
+  "SOL_short_entry_1796860800000": {
+    "symbol": "SOL",
+    "sig_type": "short_entry",
+    "trigger_time": "12/10 08:00",
+    "notified_at": "2026/12/10 00:02:18",
+    "extra": {}
+  },
+  "DOGE_short_entry_1796860800000": {
+    "symbol": "DOGE",
+    "sig_type": "short_entry",
+    "trigger_time": "12/10 08:00",
+    "notified_at": "2026/12/10 00:02:18",
+    "extra": {}
+  },
+  "CC_short_entry_1796860800000": {
+    "symbol": "CC",
+    "sig_type": "short_entry",
+    "trigger_time": "12/10 08:00",
+    "notified_at": "2026/12/10 00:02:18",
+    "extra": {}
+  },
+  "LTC_short_entry_1796860800000": {
+    "symbol": "LTC",
+    "sig_type": "short_entry",
+    "trigger_time": "12/10 08:00",
+    "notified_at": "2026/12/10 00:02:18",
+    "extra": {}
+  },
+  "AVAX_short_entry_1796860800000": {
+    "symbol": "AVAX",
+    "sig_type": "short_entry",
+    "trigger_time": "12/10 08:00",
+    "notified_at": "2026/12/10 00:02:18",
+    "extra": {}
   }
 }
