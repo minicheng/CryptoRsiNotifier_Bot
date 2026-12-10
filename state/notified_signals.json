@@ -1,11 +1,4 @@
 {
-  "GRAM_short_entry_1795694400000": {
-    "symbol": "GRAM",
-    "sig_type": "short_entry",
-    "trigger_time": "11/26 20:00",
-    "notified_at": "2026/11/26 12:01:44",
-    "extra": {}
-  },
   "XMR_short_exit_1795698000000": {
     "symbol": "XMR",
     "sig_type": "short_exit",
