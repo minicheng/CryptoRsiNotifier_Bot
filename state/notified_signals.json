@@ -1426,5 +1426,19 @@
     "trigger_time": "12/11 15:00",
     "notified_at": "2026/12/11 07:41:25",
     "extra": {}
+  },
+  "ZEC_short_exit_1796972400000": {
+    "symbol": "ZEC",
+    "sig_type": "short_exit",
+    "trigger_time": "12/11 15:00",
+    "notified_at": "2026/12/11 07:51:42",
+    "extra": {}
+  },
+  "UNI_short_exit_1796972400000": {
+    "symbol": "UNI",
+    "sig_type": "short_exit",
+    "trigger_time": "12/11 15:00",
+    "notified_at": "2026/12/11 07:51:42",
+    "extra": {}
   }
 }
