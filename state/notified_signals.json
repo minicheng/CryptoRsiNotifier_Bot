@@ -1,11 +1,4 @@
 {
-  "BTC_short_exit_1795788000000": {
-    "symbol": "BTC",
-    "sig_type": "short_exit",
-    "trigger_time": "11/27 22:00",
-    "notified_at": "2026/11/27 14:51:29",
-    "extra": {}
-  },
   "ETH_short_exit_1795788000000": {
     "symbol": "ETH",
     "sig_type": "short_exit",
@@ -1467,6 +1460,20 @@
     "sig_type": "short_exit",
     "trigger_time": "12/11 22:00",
     "notified_at": "2026/12/11 14:41:40",
+    "extra": {}
+  },
+  "ZEC_short_exit_1796997600000": {
+    "symbol": "ZEC",
+    "sig_type": "short_exit",
+    "trigger_time": "12/11 22:00",
+    "notified_at": "2026/12/11 15:02:08",
+    "extra": {}
+  },
+  "LINK_short_exit_1796997600000": {
+    "symbol": "LINK",
+    "sig_type": "short_exit",
+    "trigger_time": "12/11 22:00",
+    "notified_at": "2026/12/11 15:02:08",
     "extra": {}
   }
 }
