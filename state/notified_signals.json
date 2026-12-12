@@ -1,11 +1,4 @@
 {
-  "XLM_short_exit_1795860000000": {
-    "symbol": "XLM",
-    "sig_type": "short_exit",
-    "trigger_time": "11/28 18:00",
-    "notified_at": "2026/11/28 10:01:30",
-    "extra": {}
-  },
   "BTC_short_exit_1795870800000": {
     "symbol": "BTC",
     "sig_type": "short_exit",
