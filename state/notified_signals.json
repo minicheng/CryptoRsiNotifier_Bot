@@ -1,32 +1,4 @@
 {
-  "BTC_short_exit_1795870800000": {
-    "symbol": "BTC",
-    "sig_type": "short_exit",
-    "trigger_time": "11/28 21:00",
-    "notified_at": "2026/11/28 13:41:29",
-    "extra": {}
-  },
-  "ETH_short_exit_1795870800000": {
-    "symbol": "ETH",
-    "sig_type": "short_exit",
-    "trigger_time": "11/28 21:00",
-    "notified_at": "2026/11/28 13:41:29",
-    "extra": {}
-  },
-  "XLM_short_exit_1795870800000": {
-    "symbol": "XLM",
-    "sig_type": "short_exit",
-    "trigger_time": "11/28 21:00",
-    "notified_at": "2026/11/28 13:41:29",
-    "extra": {}
-  },
-  "AVAX_short_exit_1795870800000": {
-    "symbol": "AVAX",
-    "sig_type": "short_exit",
-    "trigger_time": "11/28 21:00",
-    "notified_at": "2026/11/28 13:51:15",
-    "extra": {}
-  },
   "TRX_short_exit_1795885200000": {
     "symbol": "TRX",
     "sig_type": "short_exit",
