@@ -1,11 +1,4 @@
 {
-  "TRX_short_exit_1795953600000": {
-    "symbol": "TRX",
-    "sig_type": "short_exit",
-    "trigger_time": "11/29 20:00",
-    "notified_at": "2026/11/29 13:01:54",
-    "extra": {}
-  },
   "XRP_short_entry_1795957200000": {
     "symbol": "XRP",
     "sig_type": "short_entry",
