@@ -1,18 +1,4 @@
 {
-  "BTC_short_exit_1795946400000": {
-    "symbol": "BTC",
-    "sig_type": "short_exit",
-    "trigger_time": "11/29 18:00",
-    "notified_at": "2026/11/29 10:01:41",
-    "extra": {}
-  },
-  "UNI_short_exit_1795946400000": {
-    "symbol": "UNI",
-    "sig_type": "short_exit",
-    "trigger_time": "11/29 18:00",
-    "notified_at": "2026/11/29 10:01:41",
-    "extra": {}
-  },
   "CC_short_exit_1795946400000": {
     "symbol": "CC",
     "sig_type": "short_exit",
