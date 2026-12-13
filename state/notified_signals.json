@@ -1,11 +1,4 @@
 {
-  "LTC_short_exit_1795953600000": {
-    "symbol": "LTC",
-    "sig_type": "short_exit",
-    "trigger_time": "11/29 20:00",
-    "notified_at": "2026/11/29 12:21:26",
-    "extra": {}
-  },
   "TRX_short_exit_1795953600000": {
     "symbol": "TRX",
     "sig_type": "short_exit",
