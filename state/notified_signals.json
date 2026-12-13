@@ -1,11 +1,4 @@
 {
-  "AVAX_short_exit_1795939200000": {
-    "symbol": "AVAX",
-    "sig_type": "short_exit",
-    "trigger_time": "11/29 16:00",
-    "notified_at": "2026/11/29 08:41:18",
-    "extra": {}
-  },
   "XLM_short_exit_1795939200000": {
     "symbol": "XLM",
     "sig_type": "short_exit",
