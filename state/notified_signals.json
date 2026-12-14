@@ -1230,5 +1230,12 @@
     "trigger_time": "12/14 08:00",
     "notified_at": "2026/12/14 00:01:52",
     "extra": {}
+  },
+  "DOGE_short_entry_1797206400000": {
+    "symbol": "DOGE",
+    "sig_type": "short_entry",
+    "trigger_time": "12/14 08:00",
+    "notified_at": "2026/12/14 00:21:14",
+    "extra": {}
   }
 }
