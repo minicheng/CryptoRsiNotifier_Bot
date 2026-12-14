@@ -1216,5 +1216,33 @@
     "trigger_time": "12/14 08:00",
     "notified_at": "2026/12/14 00:21:14",
     "extra": {}
+  },
+  "XRP_short_exit_1797264000000": {
+    "symbol": "XRP",
+    "sig_type": "short_exit",
+    "trigger_time": "12/15 00:00",
+    "notified_at": "2026/12/14 16:51:55",
+    "extra": {}
+  },
+  "ZEC_short_exit_1797264000000": {
+    "symbol": "ZEC",
+    "sig_type": "short_exit",
+    "trigger_time": "12/15 00:00",
+    "notified_at": "2026/12/14 16:51:55",
+    "extra": {}
+  },
+  "ADA_short_exit_1797264000000": {
+    "symbol": "ADA",
+    "sig_type": "short_exit",
+    "trigger_time": "12/15 00:00",
+    "notified_at": "2026/12/14 16:51:55",
+    "extra": {}
+  },
+  "NEAR_short_exit_1797264000000": {
+    "symbol": "NEAR",
+    "sig_type": "short_exit",
+    "trigger_time": "12/15 00:00",
+    "notified_at": "2026/12/14 16:51:55",
+    "extra": {}
   }
 }
