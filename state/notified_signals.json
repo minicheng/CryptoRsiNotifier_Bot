@@ -1391,5 +1391,40 @@
     "trigger_time": "12/15 10:00",
     "notified_at": "2026/12/15 02:41:10",
     "extra": {}
+  },
+  "BNB_short_exit_1797307200000": {
+    "symbol": "BNB",
+    "sig_type": "short_exit",
+    "trigger_time": "12/15 12:00",
+    "notified_at": "2026/12/15 04:11:54",
+    "extra": {}
+  },
+  "SOL_short_exit_1797307200000": {
+    "symbol": "SOL",
+    "sig_type": "short_exit",
+    "trigger_time": "12/15 12:00",
+    "notified_at": "2026/12/15 04:11:54",
+    "extra": {}
+  },
+  "LINK_short_exit_1797307200000": {
+    "symbol": "LINK",
+    "sig_type": "short_exit",
+    "trigger_time": "12/15 12:00",
+    "notified_at": "2026/12/15 04:11:54",
+    "extra": {}
+  },
+  "BCH_short_exit_1797307200000": {
+    "symbol": "BCH",
+    "sig_type": "short_exit",
+    "trigger_time": "12/15 12:00",
+    "notified_at": "2026/12/15 04:11:54",
+    "extra": {}
+  },
+  "AVAX_short_exit_1797307200000": {
+    "symbol": "AVAX",
+    "sig_type": "short_exit",
+    "trigger_time": "12/15 12:00",
+    "notified_at": "2026/12/15 04:11:54",
+    "extra": {}
   }
 }
