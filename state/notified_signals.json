@@ -1426,5 +1426,12 @@
     "trigger_time": "12/15 12:00",
     "notified_at": "2026/12/15 04:11:54",
     "extra": {}
+  },
+  "BCH_short_exit_1797310800000": {
+    "symbol": "BCH",
+    "sig_type": "short_exit",
+    "trigger_time": "12/15 13:00",
+    "notified_at": "2026/12/15 05:11:38",
+    "extra": {}
   }
 }
