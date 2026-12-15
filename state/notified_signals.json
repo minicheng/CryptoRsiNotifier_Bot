@@ -1440,5 +1440,12 @@
     "trigger_time": "12/15 13:00",
     "notified_at": "2026/12/15 05:31:22",
     "extra": {}
+  },
+  "LINK_short_exit_1797310800000": {
+    "symbol": "LINK",
+    "sig_type": "short_exit",
+    "trigger_time": "12/15 13:00",
+    "notified_at": "2026/12/15 06:01:38",
+    "extra": {}
   }
 }
