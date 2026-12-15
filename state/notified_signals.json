@@ -1,25 +1,4 @@
 {
-  "BTC_short_entry_1796148000000": {
-    "symbol": "BTC",
-    "sig_type": "short_entry",
-    "trigger_time": "12/02 02:00",
-    "notified_at": "2026/12/01 18:05:26",
-    "extra": {}
-  },
-  "NEAR_short_entry_1796148000000": {
-    "symbol": "NEAR",
-    "sig_type": "short_entry",
-    "trigger_time": "12/02 02:00",
-    "notified_at": "2026/12/01 18:05:26",
-    "extra": {}
-  },
-  "AVAX_short_entry_1796148000000": {
-    "symbol": "AVAX",
-    "sig_type": "short_entry",
-    "trigger_time": "12/02 02:00",
-    "notified_at": "2026/12/01 18:05:26",
-    "extra": {}
-  },
   "LINK_short_exit_1796162400000": {
     "symbol": "LINK",
     "sig_type": "short_exit",
