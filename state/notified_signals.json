@@ -1461,5 +1461,12 @@
     "trigger_time": "12/16 22:00",
     "notified_at": "2026/12/16 14:11:38",
     "extra": {}
+  },
+  "ETH_short_exit_1797429600000": {
+    "symbol": "ETH",
+    "sig_type": "short_exit",
+    "trigger_time": "12/16 22:00",
+    "notified_at": "2026/12/16 14:41:09",
+    "extra": {}
   }
 }
