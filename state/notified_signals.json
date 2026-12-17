@@ -1,11 +1,4 @@
 {
-  "ZEC_short_entry_1796302800000": {
-    "symbol": "ZEC",
-    "sig_type": "short_entry",
-    "trigger_time": "12/03 21:00",
-    "notified_at": "2026/12/03 23:01:53",
-    "extra": {}
-  },
   "ZEC_short_entry_1796320800000": {
     "symbol": "ZEC",
     "sig_type": "short_entry",
