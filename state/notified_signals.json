@@ -1307,5 +1307,19 @@
     "trigger_time": "12/18 21:00",
     "notified_at": "2026/12/18 13:21:37",
     "extra": {}
+  },
+  "XRP_short_entry_1797602400000": {
+    "symbol": "XRP",
+    "sig_type": "short_entry",
+    "trigger_time": "12/18 22:00",
+    "notified_at": "2026/12/18 14:52:21",
+    "extra": {}
+  },
+  "SOL_short_entry_1797602400000": {
+    "symbol": "SOL",
+    "sig_type": "short_entry",
+    "trigger_time": "12/18 22:00",
+    "notified_at": "2026/12/18 14:52:21",
+    "extra": {}
   }
 }
