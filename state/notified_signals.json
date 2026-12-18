@@ -1,11 +1,4 @@
 {
-  "XMR_short_exit_1796392800000": {
-    "symbol": "XMR",
-    "sig_type": "short_exit",
-    "trigger_time": "12/04 22:00",
-    "notified_at": "2026/12/04 14:51:45",
-    "extra": {}
-  },
   "XRP_short_exit_1796396400000": {
     "symbol": "XRP",
     "sig_type": "short_exit",
@@ -1320,6 +1313,13 @@
     "sig_type": "short_entry",
     "trigger_time": "12/18 22:00",
     "notified_at": "2026/12/18 14:52:21",
+    "extra": {}
+  },
+  "XRP_short_entry_1797606000000": {
+    "symbol": "XRP",
+    "sig_type": "short_entry",
+    "trigger_time": "12/18 23:00",
+    "notified_at": "2026/12/18 15:01:35",
     "extra": {}
   }
 }
