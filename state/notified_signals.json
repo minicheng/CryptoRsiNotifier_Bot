@@ -1,11 +1,4 @@
 {
-  "XRP_short_exit_1796374800000": {
-    "symbol": "XRP",
-    "sig_type": "short_exit",
-    "trigger_time": "12/04 17:00",
-    "notified_at": "2026/12/04 09:51:42",
-    "extra": {}
-  },
   "XMR_short_exit_1796392800000": {
     "symbol": "XMR",
     "sig_type": "short_exit",
