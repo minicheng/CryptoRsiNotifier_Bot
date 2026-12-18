@@ -1293,5 +1293,12 @@
     "trigger_time": "12/19 00:00",
     "notified_at": "2026/12/18 16:31:55",
     "extra": {}
+  },
+  "XLM_short_entry_1797616800000": {
+    "symbol": "XLM",
+    "sig_type": "short_entry",
+    "trigger_time": "12/19 02:00",
+    "notified_at": "2026/12/18 18:31:30",
+    "extra": {}
   }
 }
