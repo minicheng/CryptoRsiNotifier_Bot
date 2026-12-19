@@ -1,39 +1,4 @@
 {
-  "ETH_short_exit_1796468400000": {
-    "symbol": "ETH",
-    "sig_type": "short_exit",
-    "trigger_time": "12/05 19:00",
-    "notified_at": "2026/12/05 11:51:44",
-    "extra": {}
-  },
-  "BNB_short_exit_1796468400000": {
-    "symbol": "BNB",
-    "sig_type": "short_exit",
-    "trigger_time": "12/05 19:00",
-    "notified_at": "2026/12/05 11:51:44",
-    "extra": {}
-  },
-  "SOL_short_exit_1796468400000": {
-    "symbol": "SOL",
-    "sig_type": "short_exit",
-    "trigger_time": "12/05 19:00",
-    "notified_at": "2026/12/05 11:51:44",
-    "extra": {}
-  },
-  "ADA_short_exit_1796468400000": {
-    "symbol": "ADA",
-    "sig_type": "short_exit",
-    "trigger_time": "12/05 19:00",
-    "notified_at": "2026/12/05 11:51:44",
-    "extra": {}
-  },
-  "NEAR_short_exit_1796468400000": {
-    "symbol": "NEAR",
-    "sig_type": "short_exit",
-    "trigger_time": "12/05 19:00",
-    "notified_at": "2026/12/05 11:51:44",
-    "extra": {}
-  },
   "LINK_short_exit_1796472000000": {
     "symbol": "LINK",
     "sig_type": "short_exit",
