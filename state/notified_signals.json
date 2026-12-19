@@ -1,11 +1,4 @@
 {
-  "BTW_long_exit_1796439600000": {
-    "symbol": "BTW",
-    "sig_type": "long_exit",
-    "trigger_time": "12/05 11:00",
-    "notified_at": "2026/12/05 03:51:12",
-    "extra": {}
-  },
   "SUI_short_exit_1796443200000": {
     "symbol": "SUI",
     "sig_type": "short_exit",
@@ -1159,6 +1152,13 @@
     "sig_type": "short_entry",
     "trigger_time": "12/19 02:00",
     "notified_at": "2026/12/18 18:31:30",
+    "extra": {}
+  },
+  "LTC_long_exit_1797652800000": {
+    "symbol": "LTC",
+    "sig_type": "long_exit",
+    "trigger_time": "12/19 12:00",
+    "notified_at": "2026/12/19 04:01:14",
     "extra": {}
   }
 }
