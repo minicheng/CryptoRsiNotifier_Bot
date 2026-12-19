@@ -992,5 +992,12 @@
     "trigger_time": "12/19 16:00",
     "notified_at": "2026/12/19 08:21:23",
     "extra": {}
+  },
+  "NEAR_short_entry_1797706800000": {
+    "symbol": "NEAR",
+    "sig_type": "short_entry",
+    "trigger_time": "12/20 03:00",
+    "notified_at": "2026/12/19 19:21:23",
+    "extra": {}
   }
 }
