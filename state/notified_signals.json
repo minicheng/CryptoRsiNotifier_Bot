@@ -1006,5 +1006,12 @@
     "trigger_time": "12/20 05:00",
     "notified_at": "2026/12/19 21:51:31",
     "extra": {}
+  },
+  "BTC_short_entry_1797724800000": {
+    "symbol": "BTC",
+    "sig_type": "short_entry",
+    "trigger_time": "12/20 08:00",
+    "notified_at": "2026/12/20 00:01:56",
+    "extra": {}
   }
 }
