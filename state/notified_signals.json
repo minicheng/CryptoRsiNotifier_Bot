@@ -1006,5 +1006,12 @@
     "trigger_time": "12/20 08:00",
     "notified_at": "2026/12/20 17:01:25",
     "extra": {}
+  },
+  "ZEC_short_entry_1797793200000": {
+    "symbol": "ZEC",
+    "sig_type": "short_entry",
+    "trigger_time": "12/21 03:00",
+    "notified_at": "2026/12/20 19:31:21",
+    "extra": {}
   }
 }
