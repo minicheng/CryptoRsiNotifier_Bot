@@ -1062,5 +1062,12 @@
     "trigger_time": "12/21 22:00",
     "notified_at": "2026/12/21 14:11:27",
     "extra": {}
+  },
+  "SUI_short_exit_1797865200000": {
+    "symbol": "SUI",
+    "sig_type": "short_exit",
+    "trigger_time": "12/21 23:00",
+    "notified_at": "2026/12/21 15:21:55",
+    "extra": {}
   }
 }
