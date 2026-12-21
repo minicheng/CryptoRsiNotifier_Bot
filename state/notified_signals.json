@@ -1,11 +1,4 @@
 {
-  "XRP_short_entry_1796666400000": {
-    "symbol": "XRP",
-    "sig_type": "short_entry",
-    "trigger_time": "12/08 02:00",
-    "notified_at": "2026/12/07 18:01:39",
-    "extra": {}
-  },
   "ETH_short_entry_1796666400000": {
     "symbol": "ETH",
     "sig_type": "short_entry",
