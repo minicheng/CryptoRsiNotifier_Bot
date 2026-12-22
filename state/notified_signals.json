@@ -1146,5 +1146,12 @@
     "trigger_time": "12/22 20:00",
     "notified_at": "2026/12/22 12:01:36",
     "extra": {}
+  },
+  "NEAR_short_exit_1797955200000": {
+    "symbol": "NEAR",
+    "sig_type": "short_exit",
+    "trigger_time": "12/23 00:00",
+    "notified_at": "2026/12/22 16:11:10",
+    "extra": {}
   }
 }
