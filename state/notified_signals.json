@@ -1153,5 +1153,12 @@
     "trigger_time": "12/23 00:00",
     "notified_at": "2026/12/22 16:11:10",
     "extra": {}
+  },
+  "HYPE_long_exit_1797973200000": {
+    "symbol": "HYPE",
+    "sig_type": "long_exit",
+    "trigger_time": "12/23 05:00",
+    "notified_at": "2026/12/22 21:14:20",
+    "extra": {}
   }
 }
