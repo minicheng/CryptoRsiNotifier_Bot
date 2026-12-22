@@ -1111,5 +1111,26 @@
     "trigger_time": "12/22 10:00",
     "notified_at": "2026/12/22 02:41:12",
     "extra": {}
+  },
+  "ZEC_short_exit_1797915600000": {
+    "symbol": "ZEC",
+    "sig_type": "short_exit",
+    "trigger_time": "12/22 13:00",
+    "notified_at": "2026/12/22 05:31:46",
+    "extra": {}
+  },
+  "ADA_short_exit_1797915600000": {
+    "symbol": "ADA",
+    "sig_type": "short_exit",
+    "trigger_time": "12/22 13:00",
+    "notified_at": "2026/12/22 05:31:46",
+    "extra": {}
+  },
+  "SUI_short_exit_1797915600000": {
+    "symbol": "SUI",
+    "sig_type": "short_exit",
+    "trigger_time": "12/22 13:00",
+    "notified_at": "2026/12/22 05:31:46",
+    "extra": {}
   }
 }
