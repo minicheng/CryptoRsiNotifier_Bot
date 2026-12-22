@@ -1,11 +1,4 @@
 {
-  "CC_short_exit_1796742000000": {
-    "symbol": "CC",
-    "sig_type": "short_exit",
-    "trigger_time": "12/08 23:00",
-    "notified_at": "2026/12/08 15:23:27",
-    "extra": {}
-  },
   "LINK_short_exit_1796781600000": {
     "symbol": "LINK",
     "sig_type": "short_exit",
