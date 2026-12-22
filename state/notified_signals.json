@@ -1132,5 +1132,12 @@
     "trigger_time": "12/22 13:00",
     "notified_at": "2026/12/22 05:31:46",
     "extra": {}
+  },
+  "LTC_long_entry_1797919200000": {
+    "symbol": "LTC",
+    "sig_type": "long_entry",
+    "trigger_time": "12/22 14:00",
+    "notified_at": "2026/12/22 06:01:31",
+    "extra": {}
   }
 }
