@@ -1,11 +1,4 @@
 {
-  "LINK_short_exit_1796781600000": {
-    "symbol": "LINK",
-    "sig_type": "short_exit",
-    "trigger_time": "12/09 10:00",
-    "notified_at": "2026/12/09 03:01:49",
-    "extra": {}
-  },
   "UNI_short_exit_1796785200000": {
     "symbol": "UNI",
     "sig_type": "short_exit",
