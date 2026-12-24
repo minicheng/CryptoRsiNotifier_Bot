@@ -1,11 +1,4 @@
 {
-  "CC_short_entry_1796868000000": {
-    "symbol": "CC",
-    "sig_type": "short_entry",
-    "trigger_time": "12/10 10:00",
-    "notified_at": "2026/12/10 02:41:02",
-    "extra": {}
-  },
   "AVAX_short_entry_1796875200000": {
     "symbol": "AVAX",
     "sig_type": "short_entry",
