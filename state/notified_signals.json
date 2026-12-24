@@ -1174,5 +1174,12 @@
     "trigger_time": "12/24 23:00",
     "notified_at": "2026/12/24 15:01:28",
     "extra": {}
+  },
+  "LINK_long_exit_1798124400000": {
+    "symbol": "LINK",
+    "sig_type": "long_exit",
+    "trigger_time": "12/24 23:00",
+    "notified_at": "2026/12/24 15:11:27",
+    "extra": {}
   }
 }
