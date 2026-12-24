@@ -1,11 +1,4 @@
 {
-  "DOGE_short_entry_1796882400000": {
-    "symbol": "DOGE",
-    "sig_type": "short_entry",
-    "trigger_time": "12/10 14:00",
-    "notified_at": "2026/12/10 07:01:41",
-    "extra": {}
-  },
   "ETH_short_entry_1796882400000": {
     "symbol": "ETH",
     "sig_type": "short_entry",
