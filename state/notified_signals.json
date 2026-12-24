@@ -1146,5 +1146,12 @@
     "trigger_time": "12/23 08:00",
     "notified_at": "2026/12/23 13:01:45",
     "extra": {}
+  },
+  "UNI_long_exit_1798095600000": {
+    "symbol": "UNI",
+    "sig_type": "long_exit",
+    "trigger_time": "12/24 15:00",
+    "notified_at": "2026/12/24 07:41:14",
+    "extra": {}
   }
 }
