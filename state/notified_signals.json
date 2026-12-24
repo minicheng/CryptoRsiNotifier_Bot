@@ -1153,5 +1153,12 @@
     "trigger_time": "12/24 15:00",
     "notified_at": "2026/12/24 07:41:14",
     "extra": {}
+  },
+  "AVAX_long_exit_1798099200000": {
+    "symbol": "AVAX",
+    "sig_type": "long_exit",
+    "trigger_time": "12/24 16:00",
+    "notified_at": "2026/12/24 08:11:23",
+    "extra": {}
   }
 }
