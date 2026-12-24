@@ -1,18 +1,4 @@
 {
-  "ETH_short_entry_1796882400000": {
-    "symbol": "ETH",
-    "sig_type": "short_entry",
-    "trigger_time": "12/10 14:00",
-    "notified_at": "2026/12/10 09:01:55",
-    "extra": {}
-  },
-  "XRP_short_entry_1796860800000": {
-    "symbol": "XRP",
-    "sig_type": "short_entry",
-    "trigger_time": "12/10 08:00",
-    "notified_at": "2026/12/10 09:01:55",
-    "extra": {}
-  },
   "HYPE_short_entry_1796904000000": {
     "symbol": "HYPE",
     "sig_type": "short_entry",
