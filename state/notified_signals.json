@@ -1076,5 +1076,12 @@
     "trigger_time": "12/25 02:00",
     "notified_at": "2026/12/24 18:01:36",
     "extra": {}
+  },
+  "ETH_long_exit_1798189200000": {
+    "symbol": "ETH",
+    "sig_type": "long_exit",
+    "trigger_time": "12/25 17:00",
+    "notified_at": "2026/12/25 09:51:26",
+    "extra": {}
   }
 }
