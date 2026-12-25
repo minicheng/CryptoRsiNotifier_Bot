@@ -1,11 +1,4 @@
 {
-  "XMR_short_exit_1797008400000": {
-    "symbol": "XMR",
-    "sig_type": "short_exit",
-    "trigger_time": "12/12 01:00",
-    "notified_at": "2026/12/11 17:21:47",
-    "extra": {}
-  },
   "BTC_short_entry_1797030000000": {
     "symbol": "BTC",
     "sig_type": "short_entry",
