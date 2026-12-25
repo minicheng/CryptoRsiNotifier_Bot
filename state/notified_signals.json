@@ -1034,5 +1034,12 @@
     "trigger_time": "12/25 18:00",
     "notified_at": "2026/12/25 10:41:21",
     "extra": {}
+  },
+  "BCH_short_entry_1798225200000": {
+    "symbol": "BCH",
+    "sig_type": "short_entry",
+    "trigger_time": "12/26 03:00",
+    "notified_at": "2026/12/25 19:31:15",
+    "extra": {}
   }
 }
