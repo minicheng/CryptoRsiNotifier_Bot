@@ -1,18 +1,4 @@
 {
-  "ZEC_short_exit_1796997600000": {
-    "symbol": "ZEC",
-    "sig_type": "short_exit",
-    "trigger_time": "12/11 22:00",
-    "notified_at": "2026/12/11 15:02:08",
-    "extra": {}
-  },
-  "LINK_short_exit_1796997600000": {
-    "symbol": "LINK",
-    "sig_type": "short_exit",
-    "trigger_time": "12/11 22:00",
-    "notified_at": "2026/12/11 15:02:08",
-    "extra": {}
-  },
   "XMR_short_exit_1797008400000": {
     "symbol": "XMR",
     "sig_type": "short_exit",
