@@ -1,11 +1,4 @@
 {
-  "HYPE_short_exit_1796954400000": {
-    "symbol": "HYPE",
-    "sig_type": "short_exit",
-    "trigger_time": "12/11 10:00",
-    "notified_at": "2026/12/11 02:51:12",
-    "extra": {}
-  },
   "TRX_short_exit_1796958000000": {
     "symbol": "TRX",
     "sig_type": "short_exit",
