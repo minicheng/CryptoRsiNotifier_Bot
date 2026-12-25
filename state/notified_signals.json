@@ -1,18 +1,4 @@
 {
-  "XRP_short_exit_1796997600000": {
-    "symbol": "XRP",
-    "sig_type": "short_exit",
-    "trigger_time": "12/11 22:00",
-    "notified_at": "2026/12/11 14:41:40",
-    "extra": {}
-  },
-  "SOL_short_exit_1796997600000": {
-    "symbol": "SOL",
-    "sig_type": "short_exit",
-    "trigger_time": "12/11 22:00",
-    "notified_at": "2026/12/11 14:41:40",
-    "extra": {}
-  },
   "ZEC_short_exit_1796997600000": {
     "symbol": "ZEC",
     "sig_type": "short_exit",
