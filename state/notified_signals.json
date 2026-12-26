@@ -1,11 +1,4 @@
 {
-  "BTW_long_exit_1797044400000": {
-    "symbol": "BTW",
-    "sig_type": "long_exit",
-    "trigger_time": "12/12 11:00",
-    "notified_at": "2026/12/12 03:01:26",
-    "extra": {}
-  },
   "LTC_short_entry_1797055200000": {
     "symbol": "LTC",
     "sig_type": "short_entry",
