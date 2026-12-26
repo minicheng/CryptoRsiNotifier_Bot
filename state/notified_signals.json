@@ -1118,5 +1118,12 @@
     "trigger_time": "12/26 14:00",
     "notified_at": "2026/12/26 06:21:18",
     "extra": {}
+  },
+  "CC_long_exit_1798272000000": {
+    "symbol": "CC",
+    "sig_type": "long_exit",
+    "trigger_time": "12/26 16:00",
+    "notified_at": "2026/12/26 08:51:21",
+    "extra": {}
   }
 }
