@@ -1132,5 +1132,12 @@
     "trigger_time": "12/26 17:00",
     "notified_at": "2026/12/26 09:11:12",
     "extra": {}
+  },
+  "ADA_short_exit_1798279200000": {
+    "symbol": "ADA",
+    "sig_type": "short_exit",
+    "trigger_time": "12/26 18:00",
+    "notified_at": "2026/12/26 10:11:12",
+    "extra": {}
   }
 }
