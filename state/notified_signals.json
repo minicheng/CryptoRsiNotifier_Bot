@@ -1,11 +1,4 @@
 {
-  "BTC_short_entry_1797030000000": {
-    "symbol": "BTC",
-    "sig_type": "short_entry",
-    "trigger_time": "12/12 07:00",
-    "notified_at": "2026/12/12 00:01:49",
-    "extra": {}
-  },
   "BTW_long_exit_1797044400000": {
     "symbol": "BTW",
     "sig_type": "long_exit",
@@ -1096,6 +1089,13 @@
     "sig_type": "long_exit",
     "trigger_time": "12/26 06:00",
     "notified_at": "2026/12/25 22:51:16",
+    "extra": {}
+  },
+  "XMR_long_exit_1798239600000": {
+    "symbol": "XMR",
+    "sig_type": "long_exit",
+    "trigger_time": "12/26 07:00",
+    "notified_at": "2026/12/26 00:11:09",
     "extra": {}
   }
 }
