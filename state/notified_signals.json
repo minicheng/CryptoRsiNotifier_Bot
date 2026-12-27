@@ -1153,5 +1153,12 @@
     "trigger_time": "12/28 02:00",
     "notified_at": "2026/12/27 18:11:17",
     "extra": {}
+  },
+  "XMR_long_exit_1798401600000": {
+    "symbol": "XMR",
+    "sig_type": "long_exit",
+    "trigger_time": "12/28 04:00",
+    "notified_at": "2026/12/27 20:31:22",
+    "extra": {}
   }
 }
