@@ -1,11 +1,4 @@
 {
-  "HYPE_short_entry_1797141600000": {
-    "symbol": "HYPE",
-    "sig_type": "short_entry",
-    "trigger_time": "12/13 14:00",
-    "notified_at": "2026/12/13 06:01:38",
-    "extra": {}
-  },
   "ETH_short_entry_1797184800000": {
     "symbol": "ETH",
     "sig_type": "short_entry",
