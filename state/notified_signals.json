@@ -1,11 +1,4 @@
 {
-  "AVAX_short_entry_1797127200000": {
-    "symbol": "AVAX",
-    "sig_type": "short_entry",
-    "trigger_time": "12/13 10:00",
-    "notified_at": "2026/12/13 02:11:06",
-    "extra": {}
-  },
   "HYPE_short_entry_1797141600000": {
     "symbol": "HYPE",
     "sig_type": "short_entry",
@@ -1131,6 +1124,13 @@
     "sig_type": "long_entry",
     "trigger_time": "12/27 08:00",
     "notified_at": "2026/12/27 00:01:37",
+    "extra": {}
+  },
+  "DOGE_short_exit_1798336800000": {
+    "symbol": "DOGE",
+    "sig_type": "short_exit",
+    "trigger_time": "12/27 10:00",
+    "notified_at": "2026/12/27 02:21:10",
     "extra": {}
   }
 }
