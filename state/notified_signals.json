@@ -1,11 +1,4 @@
 {
-  "ETH_short_entry_1797184800000": {
-    "symbol": "ETH",
-    "sig_type": "short_entry",
-    "trigger_time": "12/14 02:00",
-    "notified_at": "2026/12/13 18:01:28",
-    "extra": {}
-  },
   "XMR_short_entry_1797206400000": {
     "symbol": "XMR",
     "sig_type": "short_entry",
@@ -1152,6 +1145,13 @@
     "sig_type": "long_exit",
     "trigger_time": "12/27 21:00",
     "notified_at": "2026/12/27 13:31:26",
+    "extra": {}
+  },
+  "ZEC_long_exit_1798394400000": {
+    "symbol": "ZEC",
+    "sig_type": "long_exit",
+    "trigger_time": "12/28 02:00",
+    "notified_at": "2026/12/27 18:11:17",
     "extra": {}
   }
 }
