@@ -1139,5 +1139,12 @@
     "trigger_time": "12/27 19:00",
     "notified_at": "2026/12/27 11:01:29",
     "extra": {}
+  },
+  "TRX_long_exit_1798372800000": {
+    "symbol": "TRX",
+    "sig_type": "long_exit",
+    "trigger_time": "12/27 20:00",
+    "notified_at": "2026/12/27 12:21:14",
+    "extra": {}
   }
 }
