@@ -1,11 +1,4 @@
 {
-  "DOGE_short_entry_1797206400000": {
-    "symbol": "DOGE",
-    "sig_type": "short_entry",
-    "trigger_time": "12/14 08:00",
-    "notified_at": "2026/12/14 00:21:14",
-    "extra": {}
-  },
   "XRP_short_exit_1797264000000": {
     "symbol": "XRP",
     "sig_type": "short_exit",
@@ -1159,6 +1152,13 @@
     "sig_type": "short_exit",
     "trigger_time": "12/28 07:00",
     "notified_at": "2026/12/27 23:31:23",
+    "extra": {}
+  },
+  "XLM_short_exit_1798416000000": {
+    "symbol": "XLM",
+    "sig_type": "short_exit",
+    "trigger_time": "12/28 08:00",
+    "notified_at": "2026/12/28 00:31:15",
     "extra": {}
   }
 }
