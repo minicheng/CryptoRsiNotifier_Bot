@@ -1097,5 +1097,19 @@
     "trigger_time": "12/28 23:00",
     "notified_at": "2026/12/28 15:41:47",
     "extra": {}
+  },
+  "XRP_long_entry_1798502400000": {
+    "symbol": "XRP",
+    "sig_type": "long_entry",
+    "trigger_time": "12/29 08:00",
+    "notified_at": "2026/12/29 00:02:00",
+    "extra": {}
+  },
+  "TRX_long_entry_1798502400000": {
+    "symbol": "TRX",
+    "sig_type": "long_entry",
+    "trigger_time": "12/29 08:00",
+    "notified_at": "2026/12/29 00:02:00",
+    "extra": {}
   }
 }
