@@ -1069,5 +1069,12 @@
     "trigger_time": "12/30 02:00",
     "notified_at": "2026/12/29 18:11:11",
     "extra": {}
+  },
+  "ZEC_long_exit_1798581600000": {
+    "symbol": "ZEC",
+    "sig_type": "long_exit",
+    "trigger_time": "12/30 06:00",
+    "notified_at": "2026/12/29 22:22:04",
+    "extra": {}
   }
 }
