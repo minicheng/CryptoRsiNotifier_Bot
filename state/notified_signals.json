@@ -1027,5 +1027,12 @@
     "trigger_time": "12/29 11:00",
     "notified_at": "2026/12/29 03:11:06",
     "extra": {}
+  },
+  "CC_long_entry_1798527600000": {
+    "symbol": "CC",
+    "sig_type": "long_entry",
+    "trigger_time": "12/29 15:00",
+    "notified_at": "2026/12/29 07:31:28",
+    "extra": {}
   }
 }
