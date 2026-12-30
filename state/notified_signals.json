@@ -1020,5 +1020,19 @@
     "trigger_time": "12/31 02:00",
     "notified_at": "2026/12/30 18:51:20",
     "extra": {}
+  },
+  "XRP_short_exit_1798657200000": {
+    "symbol": "XRP",
+    "sig_type": "short_exit",
+    "trigger_time": "12/31 03:00",
+    "notified_at": "2026/12/30 19:31:33",
+    "extra": {}
+  },
+  "SUI_short_exit_1798657200000": {
+    "symbol": "SUI",
+    "sig_type": "short_exit",
+    "trigger_time": "12/31 03:00",
+    "notified_at": "2026/12/30 19:31:33",
+    "extra": {}
   }
 }
