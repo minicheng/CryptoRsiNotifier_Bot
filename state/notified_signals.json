@@ -1055,5 +1055,12 @@
     "trigger_time": "12/31 07:00",
     "notified_at": "2026/12/30 23:01:31",
     "extra": {}
+  },
+  "BTC_long_exit_1798671600000": {
+    "symbol": "BTC",
+    "sig_type": "long_exit",
+    "trigger_time": "12/31 07:00",
+    "notified_at": "2026/12/30 23:51:24",
+    "extra": {}
   }
 }
