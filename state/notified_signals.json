@@ -1,11 +1,4 @@
 {
-  "XLM_short_exit_1797429600000": {
-    "symbol": "XLM",
-    "sig_type": "short_exit",
-    "trigger_time": "12/16 22:00",
-    "notified_at": "2026/12/16 14:11:38",
-    "extra": {}
-  },
   "ETH_short_exit_1797429600000": {
     "symbol": "ETH",
     "sig_type": "short_exit",
@@ -1075,6 +1068,20 @@
     "sig_type": "long_exit",
     "trigger_time": "12/30 18:00",
     "notified_at": "2026/12/30 10:31:27",
+    "extra": {}
+  },
+  "ETH_long_exit_1798639200000": {
+    "symbol": "ETH",
+    "sig_type": "long_exit",
+    "trigger_time": "12/30 22:00",
+    "notified_at": "2026/12/30 14:21:24",
+    "extra": {}
+  },
+  "UNI_long_exit_1798639200000": {
+    "symbol": "UNI",
+    "sig_type": "long_exit",
+    "trigger_time": "12/30 22:00",
+    "notified_at": "2026/12/30 14:21:24",
     "extra": {}
   }
 }
