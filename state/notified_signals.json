@@ -1076,5 +1076,19 @@
     "trigger_time": "12/31 08:00",
     "notified_at": "2026/12/31 00:41:18",
     "extra": {}
+  },
+  "SOL_long_exit_1798678800000": {
+    "symbol": "SOL",
+    "sig_type": "long_exit",
+    "trigger_time": "12/31 09:00",
+    "notified_at": "2026/12/31 01:01:20",
+    "extra": {}
+  },
+  "HYPE_long_exit_1798678800000": {
+    "symbol": "HYPE",
+    "sig_type": "long_exit",
+    "trigger_time": "12/31 09:00",
+    "notified_at": "2026/12/31 01:01:20",
+    "extra": {}
   }
 }
