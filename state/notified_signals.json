@@ -1132,5 +1132,12 @@
     "trigger_time": "12/31 17:00",
     "notified_at": "2026/12/31 10:01:32",
     "extra": {}
+  },
+  "SOL_long_exit_1798718400000": {
+    "symbol": "SOL",
+    "sig_type": "long_exit",
+    "trigger_time": "12/31 20:00",
+    "notified_at": "2026/12/31 12:51:17",
+    "extra": {}
   }
 }
