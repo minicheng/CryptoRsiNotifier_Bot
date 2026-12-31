@@ -1139,5 +1139,12 @@
     "trigger_time": "12/31 20:00",
     "notified_at": "2026/12/31 12:51:17",
     "extra": {}
+  },
+  "XRP_short_exit_1798732800000": {
+    "symbol": "XRP",
+    "sig_type": "short_exit",
+    "trigger_time": "01/01 00:00",
+    "notified_at": "2026/12/31 16:31:23",
+    "extra": {}
   }
 }
