@@ -1,25 +1,4 @@
 {
-  "ETH_short_entry_1797552000000": {
-    "symbol": "ETH",
-    "sig_type": "short_entry",
-    "trigger_time": "12/18 08:00",
-    "notified_at": "2026/12/18 00:02:01",
-    "extra": {}
-  },
-  "ADA_short_entry_1797552000000": {
-    "symbol": "ADA",
-    "sig_type": "short_entry",
-    "trigger_time": "12/18 08:00",
-    "notified_at": "2026/12/18 00:02:01",
-    "extra": {}
-  },
-  "AVAX_short_entry_1797552000000": {
-    "symbol": "AVAX",
-    "sig_type": "short_entry",
-    "trigger_time": "12/18 08:00",
-    "notified_at": "2026/12/18 00:02:01",
-    "extra": {}
-  },
   "BNB_short_entry_1797552000000": {
     "symbol": "BNB",
     "sig_type": "short_entry",
