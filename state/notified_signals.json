@@ -1125,5 +1125,33 @@
     "trigger_time": "01/01 20:00",
     "notified_at": "2027/01/01 12:41:07",
     "extra": {}
+  },
+  "HYPE_long_exit_1798808400000": {
+    "symbol": "HYPE",
+    "sig_type": "long_exit",
+    "trigger_time": "01/01 21:00",
+    "notified_at": "2027/01/01 13:21:32",
+    "extra": {}
+  },
+  "NEAR_long_exit_1798808400000": {
+    "symbol": "NEAR",
+    "sig_type": "long_exit",
+    "trigger_time": "01/01 21:00",
+    "notified_at": "2027/01/01 13:21:32",
+    "extra": {}
+  },
+  "BNB_short_entry_1798808400000": {
+    "symbol": "BNB",
+    "sig_type": "short_entry",
+    "trigger_time": "01/01 21:00",
+    "notified_at": "2027/01/01 13:21:32",
+    "extra": {}
+  },
+  "LTC_short_entry_1798808400000": {
+    "symbol": "LTC",
+    "sig_type": "short_entry",
+    "trigger_time": "01/01 21:00",
+    "notified_at": "2027/01/01 13:21:32",
+    "extra": {}
   }
 }
