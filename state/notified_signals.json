@@ -1118,5 +1118,12 @@
     "trigger_time": "01/01 19:00",
     "notified_at": "2027/01/01 11:11:12",
     "extra": {}
+  },
+  "NEAR_long_exit_1798804800000": {
+    "symbol": "NEAR",
+    "sig_type": "long_exit",
+    "trigger_time": "01/01 20:00",
+    "notified_at": "2027/01/01 12:41:07",
+    "extra": {}
   }
 }
