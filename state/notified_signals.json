@@ -1090,5 +1090,12 @@
     "trigger_time": "01/01 11:00",
     "notified_at": "2027/01/01 03:11:01",
     "extra": {}
+  },
+  "ADA_short_entry_1798783200000": {
+    "symbol": "ADA",
+    "sig_type": "short_entry",
+    "trigger_time": "01/01 14:00",
+    "notified_at": "2027/01/01 06:41:59",
+    "extra": {}
   }
 }
