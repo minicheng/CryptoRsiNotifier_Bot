@@ -1097,5 +1097,12 @@
     "trigger_time": "01/01 14:00",
     "notified_at": "2027/01/01 06:41:59",
     "extra": {}
+  },
+  "AVAX_short_entry_1798790400000": {
+    "symbol": "AVAX",
+    "sig_type": "short_entry",
+    "trigger_time": "01/01 16:00",
+    "notified_at": "2027/01/01 08:21:14",
+    "extra": {}
   }
 }
