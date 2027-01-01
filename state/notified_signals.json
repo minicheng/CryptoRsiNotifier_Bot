@@ -1118,5 +1118,12 @@
     "trigger_time": "01/02 05:00",
     "notified_at": "2027/01/01 21:11:15",
     "extra": {}
+  },
+  "BNB_short_exit_1798837200000": {
+    "symbol": "BNB",
+    "sig_type": "short_exit",
+    "trigger_time": "01/02 05:00",
+    "notified_at": "2027/01/01 21:41:19",
+    "extra": {}
   }
 }
