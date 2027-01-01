@@ -1,11 +1,4 @@
 {
-  "SOL_short_entry_1797552000000": {
-    "symbol": "SOL",
-    "sig_type": "short_entry",
-    "trigger_time": "12/18 08:00",
-    "notified_at": "2026/12/18 00:21:36",
-    "extra": {}
-  },
   "XRP_short_entry_1797573600000": {
     "symbol": "XRP",
     "sig_type": "short_entry",
