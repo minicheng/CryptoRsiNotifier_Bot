@@ -1,11 +1,4 @@
 {
-  "XRP_short_entry_1797591600000": {
-    "symbol": "XRP",
-    "sig_type": "short_entry",
-    "trigger_time": "12/18 19:00",
-    "notified_at": "2026/12/18 11:01:30",
-    "extra": {}
-  },
   "BCH_short_exit_1797598800000": {
     "symbol": "BCH",
     "sig_type": "short_exit",
@@ -1117,6 +1110,13 @@
     "sig_type": "short_entry",
     "trigger_time": "01/01 18:00",
     "notified_at": "2027/01/01 10:11:17",
+    "extra": {}
+  },
+  "BNB_short_entry_1798801200000": {
+    "symbol": "BNB",
+    "sig_type": "short_entry",
+    "trigger_time": "01/01 19:00",
+    "notified_at": "2027/01/01 11:11:12",
     "extra": {}
   }
 }
