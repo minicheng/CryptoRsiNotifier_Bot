@@ -1111,5 +1111,12 @@
     "trigger_time": "01/01 21:00",
     "notified_at": "2027/01/01 13:21:32",
     "extra": {}
+  },
+  "HYPE_long_exit_1798822800000": {
+    "symbol": "HYPE",
+    "sig_type": "long_exit",
+    "trigger_time": "01/02 01:00",
+    "notified_at": "2027/01/01 17:11:41",
+    "extra": {}
   }
 }
