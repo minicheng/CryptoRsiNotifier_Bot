@@ -1139,5 +1139,33 @@
     "trigger_time": "01/02 07:00",
     "notified_at": "2027/01/01 23:31:15",
     "extra": {}
+  },
+  "ETH_long_entry_1798848000000": {
+    "symbol": "ETH",
+    "sig_type": "long_entry",
+    "trigger_time": "01/02 08:00",
+    "notified_at": "2027/01/02 00:08:36",
+    "extra": {}
+  },
+  "XMR_long_entry_1798848000000": {
+    "symbol": "XMR",
+    "sig_type": "long_entry",
+    "trigger_time": "01/02 08:00",
+    "notified_at": "2027/01/02 00:08:36",
+    "extra": {}
+  },
+  "XLM_short_exit_1798848000000": {
+    "symbol": "XLM",
+    "sig_type": "short_exit",
+    "trigger_time": "01/02 08:00",
+    "notified_at": "2027/01/02 00:08:36",
+    "extra": {}
+  },
+  "AVAX_short_exit_1798848000000": {
+    "symbol": "AVAX",
+    "sig_type": "short_exit",
+    "trigger_time": "01/02 08:00",
+    "notified_at": "2027/01/02 00:08:36",
+    "extra": {}
   }
 }
