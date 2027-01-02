@@ -1293,5 +1293,12 @@
     "trigger_time": "01/02 21:00",
     "notified_at": "2027/01/02 13:21:15",
     "extra": {}
+  },
+  "DOGE_short_exit_1798898400000": {
+    "symbol": "DOGE",
+    "sig_type": "short_exit",
+    "trigger_time": "01/02 22:00",
+    "notified_at": "2027/01/02 14:11:18",
+    "extra": {}
   }
 }
