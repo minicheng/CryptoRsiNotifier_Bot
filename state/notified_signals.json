@@ -1300,5 +1300,19 @@
     "trigger_time": "01/02 22:00",
     "notified_at": "2027/01/02 14:11:18",
     "extra": {}
+  },
+  "ADA_short_exit_1798898400000": {
+    "symbol": "ADA",
+    "sig_type": "short_exit",
+    "trigger_time": "01/02 22:00",
+    "notified_at": "2027/01/02 14:21:26",
+    "extra": {}
+  },
+  "XLM_short_exit_1798898400000": {
+    "symbol": "XLM",
+    "sig_type": "short_exit",
+    "trigger_time": "01/02 22:00",
+    "notified_at": "2027/01/02 14:21:26",
+    "extra": {}
   }
 }
